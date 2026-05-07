@@ -5,7 +5,6 @@ from calculadora import Calculadora
 class TestCalculadora(unittest.TestCase):
 
     def setUp(self):
-        # Se ejecuta antes de cada prueba
         self.calc = Calculadora()
 
     def test_sumar_dos_positivos(self):
